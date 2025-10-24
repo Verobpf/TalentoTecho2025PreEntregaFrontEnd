@@ -4,9 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Talento Tech</title>
+    <title>Vivero Vero</title>
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 </head>
 
 <body>
@@ -16,23 +17,24 @@
             <img src="./assets/img/peperromia-icon.png" alt="Logo de mi tienda">
             <h1>Vivero Vero</h1>
         </div>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Buscar productos...">
+            <button>Buscar</button>
+        </div>
     </header>
 
     <nav>
         <ul>
-            <li><a href="#">Inicio</a>
-            </li>
-            <li><a href="#producto">Producto</a>
-            </li>
-            <li><a href="#contacto">Contactos</a>
-            </li>
-            <li><a href="./pages/carrito.html">Carrito</a>
-            </li>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#producto">Producto</a></li>
+            <li><a href="#contacto">Contactos</a></li>
+            <li><a href="./pages/carrito.html">Carrito</a></li>
         </ul>
     </nav>
 
     <main>
-        <img src="./assets/img/cabecera.png" alt="">
+        <img src="./assets/img/cabecera.png" alt="Banner de vivero Vero">
         <h2>Bienvenido a mi tienda</h2>
     </main>
 
@@ -41,72 +43,70 @@
         <div class="product">
             <div class="card">
                 <a href="./pages/descripcion.html">
-                    <h4>Nombre_Producto</h4>
+                    <h4>Peperomia</h4>
                     <img src="./assets/img/peperomia.webp" alt="Peperomia">
-                    <p>Descripcion breve</p>
-                    <p>Precio: <span>$XXX.XX</span></p>
+                    <p>Planta de interior compacta y fácil de cuidar.</p>
+                    <p>Precio: <span>$2500</span></p>
                 </a>
                 <button>Añadir al carrito</button>
             </div>
 
             <div class="card">
                 <a href="./pages/descripcion.html">
-                    <h4>Nombre_Producto</h4>
+                    <h4>Potus limón</h4>
                     <img src="./assets/img/potus.jpg" alt="Potus limón">
-                    <p>Descripcion breve</p>
-                    <p>Precio: <span>$XXX.XX</span></p>
+                    <p>Ideal para interiores con luz indirecta.</p>
+                    <p>Precio: <span>$1800</span></p>
                 </a>
                 <button>Añadir al carrito</button>
             </div>
 
             <div class="card">
                 <a href="./pages/descripcion.html">
-                    <h4>Nombre_Producto</h4>
+                    <h4>Monstera</h4>
                     <img src="./assets/img/monstera.webp" alt="Monstera">
-                    <p>Descripcion breve</p>
-                    <p>Precio: <span>$XXX.XX</span></p>
+                    <p>Hojas grandes y exóticas, muy decorativa.</p>
+                    <p>Precio: <span>$4200</span></p>
                 </a>
                 <button>Añadir al carrito</button>
             </div>
 
             <div class="card">
                 <a href="./pages/descripcion.html">
-                    <h4>Nombre_Producto</h4>
+                    <h4>Helecho</h4>
                     <img src="./assets/img/helecho.webp" alt="Helecho">
-                    <p>Descripcion breve</p>
-                    <p>Precio: <span>$XXX.XX</span></p>
+                    <p>Perfecto para ambientes húmedos y sombreados.</p>
+                    <p>Precio: <span>$2100</span></p>
                 </a>
                 <button>Añadir al carrito</button>
             </div>
 
             <div class="card">
                 <a href="./pages/descripcion.html">
-                    <h4>Nombre_Producto</h4>
+                    <h4>Anthurium</h4>
                     <img src="./assets/img/anturrium.webp" alt="Anthurium">
-                    <p>Descripcion breve</p>
-                    <p>Precio: <span>$XXX.XX</span></p>
+                    <p>Flores brillantes que duran varias semanas.</p>
+                    <p>Precio: <span>$3500</span></p>
                 </a>
                 <button>Añadir al carrito</button>
             </div>
 
             <div class="card">
                 <a href="./pages/descripcion.html">
-                    <h4>Nombre_Producto</h4>
+                    <h4>Singonio</h4>
                     <img src="./assets/img/syngonium.webp" alt="Singonio">
-                    <p>Descripcion breve</p>
-                    <p>Precio: <span>$XXX.XX</span></p>
+                    <p>Planta trepadora con hojas coloridas.</p>
+                    <p>Precio: <span>$2900</span></p>
                 </a>
                 <button>Añadir al carrito</button>
             </div>
         </div>
     </section>
 
-    <section id="resenia"></section>
-
     <section id="contacto">
         <form action="https://formbricks.com/" method="POST">
             <label for="name">Nombre</label>
-            <input type="text" name="name" class="name-class" required placeholder="Ingrese su nombre">
+            <input type="text" name="name" required placeholder="Ingrese su nombre">
 
             <label for="email">Correo</label>
             <input type="email" name="email" required placeholder="Ingrese su correo">
@@ -129,16 +129,13 @@
 
     <footer>
         <div class="contact">
-            <a href="">
-                <!--whatsapp-->
-                <!--instagram-->
-                <!--facebook-->
-                <!--tiktok-->
-            </a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
         </div>
-        Todos los derechos reservados
-        <br>
-        ©Proyecto Pre-Entrega - Talento Tech
+        <p>Todos los derechos reservados</p>
+        <p>© Proyecto Pre-Entrega - Talento Tech</p>
     </footer>
 
 </body>

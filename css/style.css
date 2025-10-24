@@ -7,9 +7,9 @@
 }
 
 :root {
-    --color-principal: antiquewhite;
-    --color-secundario: rgb(90, 53, 4);
-    --color-text: rgb(120, 15, 40);
+    --color-principal: #e8f0e3;   
+    --color-secundario: #5a7f59;  
+    --color-text: #2f3e2f; 
 }
 
 html {
@@ -18,30 +18,68 @@ html {
     scroll-behavior: smooth;
 }
 
-
 body {
     background-color: var(--color-principal);
 }
 
-
 header {
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    margin: 0 2rem;
+    align-items: center;
+    margin: 1rem 2rem;
+    gap: 1rem;
+
+}
+
+header .cabecera {
+    display: flex;
+    align-items: center;
     gap: 1rem;
 }
 
-header img {
-    width: 5rem;
+header .cabecera img {
+    width: auto;
+    height: 5rem;
+    object-fit: contain;
 }
 
-header h1 {
+header .cabecera h1 {
     color: var(--color-text);
     font-size: 2rem;
 }
 
-/* ✅ NAV */
+header .search-bar {
+    display: flex;
+    gap: 0.25rem;
+    flex: 1;
+    max-width: 400px;
+    justify-content: flex-end; 
+}
+
+header .search-bar input {
+    flex: 1; 
+    padding: 0.5rem;
+    border-radius: 0.5rem 0 0 0.5rem;
+    border: 1px solid var(--color-secundario);
+    font-size: 1rem;
+}
+
+header .search-bar button {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 0 0.5rem 0.5rem 0;
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+header .search-bar button:hover {
+    background-color: var(--color-text);
+    color: var(--color-principal);
+    transition: 0.3s ease;
+}
+
 nav {
     margin: 2rem auto;
 }
@@ -74,88 +112,188 @@ nav ul li:hover a {
     color: var(--color-secundario);
 }
 
-/* ✅ MAIN */
 main {
-    background-image: url('../assets/img/cabecera.png');
-    background-repeat: no-repeat;
-    background-size: cover;
-    height: 20rem;
     position: relative;
+    text-align: center;
+}
+
+main img {
+    width: 100%;       
+    height: 30rem;     
+    object-fit: cover; 
+    display: block;
+    margin: 0 auto;
 }
 
 main h2 {
     position: absolute;
-    top: 50%;
+    top: 40%;
     left: 2rem;
     color: var(--color-principal);
-    text-shadow: 4px 4px 4px var(--color-secundario);
+    text-shadow: 2px 2px 4px var(--color-secundario);
 }
+
 .container-product {
-    margin: 0 auto;
+    margin: 2rem auto;
     text-align: center;
-    
-    h3 {
-        color: var(--color-text);
-        font-weight:600;
-        text-transform: uppercase;
-        padding: 1rem;
+}
 
-    }
+.container-product h3 {
+    color: var(--color-text);
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 1rem;
+}
 
+.product {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1.5rem;
+    padding: 0 2rem;
+    justify-items: center;
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+.card {
+    width: 100%;
+    max-width: 30rem;
+    border: 1px solid black;
+    border-radius: 0.5rem;
+    background-color: var(--color-secundario);
+    box-shadow: 0 4px 4px rgb(75, 77, 75);
+    padding: 0.5rem;
+    transition: transform 0.3s ease-in-out;
+    color: var(--color-principal);
+}
+
+.card a {
+    text-decoration: none;
+    color: var(--color-principal);
+}
+
+.card h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.card p span {
+    font-weight: 700;
+}
+
+.card button {
+    margin-top: 0.75rem;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: var(--color-principal);
+    color: var(--color-secundario);
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+
+}
+
+.card button:hover {
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+@media (max-width: 1024px) {
     .product {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
-        gap: 1rem;
-        padding: 0 2rem;
-        justify-items: center;
-
-        .card {
-            width:100%;
-            border: 1px solid black;
-            border-radius: 0.5rem;
-            background-color: var(--color-secundario);
-            box-shadow: 0 4px 4px rgb(75, 77, 75);
-            padding: 0.5rem;
-            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
-            color: var(--color-text);
-
-            a {
-                text-decoration: none;
-                h4 {
-                    font-size: 1.2rem;
-                    margin-bottom: 0.5rem;
-
-                }
-                img {
-                    width: 100%;
-                    margin-right: 0.5rem auto;
-                    border-radius: 0.5rem;
-                }
-                p {
-                    span {
-                        font-weight: 700;
-                        padding: 0.25rem;
-                    }
-                }
-            }
-            button {
-                margin-top: 0.75rem;
-                padding: 0.5rem 1rem;
-                border: none;
-                border-radius: 0.5rem;
-                background-color: var(--color-principal);
-                cursor: pointer;
-
-
-            }
-
-            &:hover{
-                transform: scale(1.1);
-
-                img{
-                    transform: scale(1.05);
-                }
-            }
-        }
+        grid-template-columns: repeat(2, 1fr);
     }
+}
+
+@media (max-width: 600px) {
+    .product {
+        grid-template-columns: 1fr;
+    }
+}
+
+#contacto {
+    text-align: center;
+    padding: 2rem;
+}
+
+#contacto form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 25rem;
+    margin: 0 auto;
+}
+
+#contacto input,
+#contacto textarea {
+    padding: 0.5rem;
+    border: 1px solid var(--color-secundario);
+    border-radius: 0.5rem;
+}
+
+#contacto button {
+    margin-top: 1rem;
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+    padding: 0.75rem;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+
+#newsletter {
+    text-align: center;
+    padding: 2rem;
+}
+
+#newsletter input {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--color-secundario);
+}
+
+#newsletter button {
+    padding: 0.5rem 1rem;
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+}
+
+footer .contact {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+footer .contact i {
+    font-size: 2rem;
+    color: var(--color-principal);
+    transition: transform 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+}
+
+footer .contact i:hover {
+    transform: scale(1.2);
+    color: var(--color-text);
 }
