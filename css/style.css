@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Gothic:wght@400..700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-principal: antiquewhite;
+    --color-secundario: rgb(90, 53, 4);
+    --color-text: rgb(120, 15, 40);
+}
+
+html {
+    font-size: 16px;
+    font-family: "Special Gothic", sans-serif;
+    scroll-behavior: smooth;
+}
+
+
+body {
+    background-color: var(--color-principal);
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 2rem;
+    gap: 1rem;
+}
+
+header img {
+    width: 5rem;
+}
+
+header h1 {
+    color: var(--color-text);
+    font-size: 2rem;
+}
+
+/* ✅ NAV */
+nav {
+    margin: 2rem auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav ul li {
+    padding: 0.25rem 1rem;
+    border: 1px solid;
+    border-radius: 0.75rem;
+    background-color: var(--color-secundario);
+    color: var(--color-text);
+    cursor: pointer;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--color-principal);
+}
+
+nav ul li:hover {
+    background-color: var(--color-principal);
+}
+
+nav ul li:hover a {
+    color: var(--color-secundario);
+}
+
+/* ✅ MAIN */
+main {
+    background-image: url('../assets/img/cabecera.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 20rem;
+    position: relative;
+}
+
+main h2 {
+    position: absolute;
+    top: 50%;
+    left: 2rem;
+    color: var(--color-principal);
+    text-shadow: 4px 4px 4px var(--color-secundario);
+}
+.container-product {
+    margin: 0 auto;
+    text-align: center;
+    
+    h3 {
+        color: var(--color-text);
+        font-weight:600;
+        text-transform: uppercase;
+        padding: 1rem;
+
+    }
+
+    .product {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+        gap: 1rem;
+        padding: 0 2rem;
+        justify-items: center;
+
+        .card {
+            width:100%;
+            border: 1px solid black;
+            border-radius: 0.5rem;
+            background-color: var(--color-secundario);
+            box-shadow: 0 4px 4px rgb(75, 77, 75);
+            padding: 0.5rem;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            color: var(--color-text);
+
+            a {
+                text-decoration: none;
+                h4 {
+                    font-size: 1.2rem;
+                    margin-bottom: 0.5rem;
+
+                }
+                img {
+                    width: 100%;
+                    margin-right: 0.5rem auto;
+                    border-radius: 0.5rem;
+                }
+                p {
+                    span {
+                        font-weight: 700;
+                        padding: 0.25rem;
+                    }
+                }
+            }
+            button {
+                margin-top: 0.75rem;
+                padding: 0.5rem 1rem;
+                border: none;
+                border-radius: 0.5rem;
+                background-color: var(--color-principal);
+                cursor: pointer;
+
+
+            }
+
+            &:hover{
+                transform: scale(1.1);
+
+                img{
+                    transform: scale(1.05);
+                }
+            }
+        }
+    }
+}
