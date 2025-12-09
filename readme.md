@@ -7,4 +7,4 @@
 Descripcion: e-commerce para venta de plantas como parte de la pre entrega del proyecto de talento tech.
 
 
-Tecnologias: HTML - CSS
+Tecnologias: HTML - CSS- Js - 

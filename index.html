@@ -29,26 +29,39 @@
             <li><a href="#">Inicio</a></li>
             <li><a href="#producto">Producto</a></li>
             <li><a href="#contacto">Contactos</a></li>
-            <li><a href="./pages/carrito.html">Carrito</a></li>
+            <li>
+                <a href="./pages/carrito.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 16 16">
+                        <path fill="currentColor"
+                            d="M14 13.1V12H4.6l.6-1.1l9.2-.9L16 4H3.7L3 1H0v1h2.2l2.1 8.4L3 13v1.5c0 .8.7 1.5 1.5 1.5S6 15.3 6 14.5S5.3 13 4.5 13H12v1.5c0 .8.7 1.5 1.5 1.5s1.5-.7 1.5-1.5c0-.7-.4-1.2-1-1.4" />
+                    </svg>
+                    <div class="count">0</div>
+                </a>
+            </li>
         </ul>
     </nav>
 
     <main>
-        <img src="./assets/img/cabecera.png" alt="Banner de vivero Vero">
+        <img src="./assets/img/banner.webp" alt="Banner de vivero Vero">
         <h2>Bienvenido a mi tienda</h2>
     </main>
 
     <section id="producto" class="container-product">
         <h3>Productos</h3>
-        <div class="product">
+        <div class="product" id="product-list">
             <div class="card">
                 <a href="./pages/descripcion.html">
                     <h4>Peperomia</h4>
                     <img src="./assets/img/peperomia.webp" alt="Peperomia">
-                    <p>Planta de interior compacta y fácil de cuidar.</p>
+                    <p>Planta para interior compacta y fácil de cuidar.</p>
                     <p>Precio: <span>$2500</span></p>
                 </a>
-                <button>Añadir al carrito</button>
+                <button
+                    class="add-cart"
+                    data-id="1"
+                    data-name="Peperomia"
+                    data-price="2500"
+                >Añadir al carrito</button>
             </div>
 
             <div class="card">
@@ -58,7 +71,12 @@
                     <p>Ideal para interiores con luz indirecta.</p>
                     <p>Precio: <span>$1800</span></p>
                 </a>
-                <button>Añadir al carrito</button>
+                <button
+                    class="add-cart"
+                    data-id="2"
+                    data-name="Potus limón"
+                    data-price="1800"
+                >Añadir al carrito</button>
             </div>
 
             <div class="card">
@@ -68,7 +86,12 @@
                     <p>Hojas grandes y exóticas, muy decorativa.</p>
                     <p>Precio: <span>$4200</span></p>
                 </a>
-                <button>Añadir al carrito</button>
+                <button
+                    class="add-cart"
+                    data-id="3"
+                    data-name="Monstera"
+                    data-price="4200"
+                >Añadir al carrito</button>
             </div>
 
             <div class="card">
@@ -78,7 +101,12 @@
                     <p>Perfecto para ambientes húmedos y sombreados.</p>
                     <p>Precio: <span>$2100</span></p>
                 </a>
-                <button>Añadir al carrito</button>
+                <button
+                    class="add-cart"
+                    data-id="4"
+                    data-name="Helecho"
+                    data-price="2100"
+                >Añadir al carrito</button>
             </div>
 
             <div class="card">
@@ -88,7 +116,12 @@
                     <p>Flores brillantes que duran varias semanas.</p>
                     <p>Precio: <span>$3500</span></p>
                 </a>
-                <button>Añadir al carrito</button>
+                <button
+                    class="add-cart"
+                    data-id="5"
+                    data-name="Anthurium"
+                    data-price="3500"
+                >Añadir al carrito</button>
             </div>
 
             <div class="card">
@@ -98,7 +131,12 @@
                     <p>Planta trepadora con hojas coloridas.</p>
                     <p>Precio: <span>$2900</span></p>
                 </a>
-                <button>Añadir al carrito</button>
+                <button
+                    class="add-cart"
+                    data-id="6"
+                    data-name="Singonio"
+                    data-price="2900"
+                >Añadir al carrito</button>
             </div>
         </div>
     </section>
@@ -137,6 +175,7 @@
         <p>Todos los derechos reservados</p>
         <p>© Proyecto Pre-Entrega - Talento Tech</p>
     </footer>
+    <script src="./js/script.js"></script>
 
 </body>
 
